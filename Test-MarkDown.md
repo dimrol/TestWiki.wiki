@@ -17,3 +17,15 @@ Lista de Tareas:
 - [x] Estudiar
 - [ ] Hacer ejercisios
 - [ ] Aprobar
+
+#### Comandos
+
+Si tenemos que realizar doc sobre comandos:  formato en bloques o dentro del texto:
+
+```
+git init
+git add.
+git commit -m "message"
+```
+
+
