@@ -14,6 +14,6 @@ Lista anidada:
 
 Lista de Tareas:
 
-- [] Estudiar
-- [] Hacer ejercisios
-- [x] Aprobar
+- [x] Estudiar
+- [ ] Hacer ejercisios
+- [ ] Aprobar
