@@ -47,7 +47,7 @@ Un commando muy utilizado es:  ```npm install```
 |:---|:---:|
 |Negrita|**Texto**|
 |Cursiva|*Texto*|
-|Tachado|BBDD|
+|Tachado|~BBDD~|
 |Jueves|**Texto_texto_Texto**|
 |Viernes|***Texto texto texto***|
 
