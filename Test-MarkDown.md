@@ -32,15 +32,24 @@ Un commando muy utilizado es:  ```npm install```
 
 #### Tablas
 
+:---   ---:  :---:
 |Dia|Examen|
-|:---|---:|
+|:---|:---:|
 |Lunes|ECMA|
 |Martes|Redes|
 |Miércoles|BBDD|
 |Jueves|Java|
 |Viernes|nada|
 
+#### Formatos Básicos
 
+|Estilo|Resultado|
+|:---|:---:|
+|Negrita|**Texto**|
+|Cursiva|*Texto*|
+|Tachado|BBDD|
+|Jueves|**Texto_texto_Texto**|
+|Viernes|***Texto texto texto***|
 
 
 
