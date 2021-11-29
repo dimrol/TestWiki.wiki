@@ -28,4 +28,5 @@ git add.
 git commit -m "message"
 ```
 
+Un commando muy utilizado es:  ```npm install```
 
